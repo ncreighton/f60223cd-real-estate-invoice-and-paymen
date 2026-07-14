@@ -1,2 +1,59 @@
-# f60223cd-real-estate-invoice-and-paymen
-Every real estate investors and property managers needs this — most just don't know it yet.  Regular security updates. Works with WordPress multisite. Compatible with all major WordPress themes and page builders.  ## What's Included  - Real Estate Invoice And Payment — fully configured and ready to use - Clean admin settings panel with inline docum
+=== Real Estate Invoice and Payment WordPress Plugin ===
+Contributors: digitalforge
+Requires at least: 5.8
+Tested up to: 6.5
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Generate invoices, accept payments, track revenue, and automate receipts for Real Estate. All-in-one financial management for Real Estate sites.
+
+== Description ==
+
+Generate invoices, accept payments, track revenue, and automate receipts for Real Estate. All-in-one financial management for Real Estate sites.
+
+**Features:**
+
+* Core functionality
+
+== Installation ==
+
+1. Upload the plugin folder to `/wp-content/plugins/`
+2. Activate via WordPress admin > Plugins
+3. Configure via Settings > Real Estate Invoice and Payment WordPress Plugin
+
+== Changelog ==
+
+= 1.0.0 =
+* Initial release
+
+== Upgrade Notice ==
+
+= 1.0.0 =
+Initial release.
+
+
+---
+
+## Free vs Pro
+
+| Feature | Free | Pro |
+|---------|:----:|:---:|
+| Core functionality | Yes | Yes |
+| Basic settings | Yes | Yes |
+| Standard widgets | Yes | Yes |
+| Advanced features | - | Yes |
+| Priority support | - | Yes |
+| Custom post types | - | Yes |
+| API access | - | Yes |
+| White-label option | - | Yes |
+| Multisite support | - | Yes |
+
+### Upgrade to Pro
+
+Get the full version with all premium features, priority support, and lifetime updates.
+
+**[Get Pro Version](https://buy.stripe.com/eVq28r7r1aQAf44gUccZL3T)**
+
+- [Buy Now (Stripe)](https://buy.stripe.com/eVq28r7r1aQAf44gUccZL3T)
+
